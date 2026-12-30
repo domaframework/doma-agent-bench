@@ -13,11 +13,11 @@ val domaVersion: String by project
 dependencies {
     implementation("org.seasar.doma:doma-core:$domaVersion")
     annotationProcessor("org.seasar.doma:doma-processor:$domaVersion")
-    runtimeOnly("com.h2database:h2:2.5.252")
+    runtimeOnly("com.h2database:h2:2.6.260")
     testImplementation(platform("org.junit:junit-bom:6.1.3"))
     testImplementation("org.junit.jupiter:junit-jupiter")
     testRuntimeOnly("org.junit.platform:junit-platform-launcher")
-    testRuntimeOnly("com.h2database:h2:2.5.252")
+    testRuntimeOnly("com.h2database:h2:2.6.260")
 }
 
 tasks.withType<JavaCompile> {
